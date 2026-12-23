@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f4ee" />
+    <title>Text flow</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='10' cy='8' r='5' fill='%23c8553d'/%3E%3Cpath d='M1 4h4M1 8h3M1 12h4' stroke='%23222' stroke-width='1.5'/%3E%3C/svg%3E" />
+    <script type="module" crossorigin src="./assets/index-CgG_8VVG.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-yaVgGcQE.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1 id="title"></h1>
+        <label class="toggle"><input id="outlines" type="checkbox" /> Outlines</label>
+      </header>
+
+      <!-- The canvas draws the text. The circles are real elements on top of
+           it, so they can take focus and be moved with the arrow keys. -->
+      <div id="stage" class="stage">
+        <canvas id="canvas" aria-hidden="true"></canvas>
+      </div>
+
+      <p id="stats" class="stats" aria-live="off"></p>
+
+      <!-- Canvas text is invisible to screen readers and to find-in-page.
+           The same words are kept here for both. -->
+      <article id="plain" class="sr"></article>
+    </main>
+  </body>
+</html>
